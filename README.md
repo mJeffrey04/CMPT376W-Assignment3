@@ -22,6 +22,10 @@ Do note, depending on your installation, the terminal command `python` may not p
 
 The script scans your log and tallies the number of entries that fall under the given `--level` filter (defaulting to all entries when no `--level` is supplied). You will be returned a number once the script is finished. The script does not modify the input CSV in any way, so it may be run on production files without worrying about any side effects.
 
+To see a list of valid options, run:
+
+`python loglens.py --help`
+
 ## Input format
 
 The input should be a `.csv` file. Accepted log levels are `INFO`, `WARN`, and `ERROR` (uppercase). An example log is included in this repository under `data/sample_logs.csv`.
