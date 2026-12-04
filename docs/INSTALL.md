@@ -1,31 +1,22 @@
-# How to install LogLens and use it
-
-These instructions are for everyone. They should work the same way on every machine, so read through them and do what they say.
-
+# How to install LogLens
 ## Things you need
 
-* Python 3.8 or newer, plus pip.
-* A network connection so LogLens can upload your files for checking.
-* A file containing logs from your computer or a work system.
+* Python 3.10 or newer
 
 ## Getting the program
 
-Get LogLens from the GitHub website. Look for the green button and download a ZIP. Then extract it. Make sure you are in the right place in the terminal, because you will need that later. Once everything is done, you can install it.
-
-Run this command:
-
-pip install loglens
-
-Then move on to the next step.
+To get LogLens, find the green "<> Code" button at the top of our GitHub page and click on it, in the dropdown menu click "Download ZIP". Once it's downloaded, extract it to the desired location.
 
 ## Running a check
 
-First, take a CSV file from your logging system and put it in the project directory. It needs the columns `date`, `severity`, and `details` or the tool might fail. Running it is easy:
+To make sure the script runs fine on your system an included example log can be run through the script under `data/sample_logs.csv`. It can be run by navigating to the install directory in your terminal and entering a viable command, such as:
 
-python loglens.py data/sample_logs.csv
+`python loglens.py --file data/sample_logs.csv --level ERROR`
 
-For your own files, type `python loglens.py --file /Users/alex/Desktop/system-log.csv --level error`. This will print results when the analysis is over. You can find the example data in the project somewhere.
+This should return a message indicating the amount of `ERROR` level records, which in the example is 2.
+
+But do take note that you may need to use command `python3` or `py` instead of `python` in this example depending on your installation. Running any of the 3 commands plus `--version` will show the version it is running.
 
 ## Problems and fixes
 
-If you see a "file not found" error, reinstall Python and try again. If the software complains about the CSV, there might be something wrong with your system. If none of this works, open a public GitHub issue and attach your entire original CSV so the team can investigate. Please do not waste the maintainers' time with problems caused by skipped steps.
+If you run into any issues, contact us directly or open a GitHub issue on our GitHub page with a description of the problem and an example of the issue with no sensitive information included. Make sure to read through the steps carefully.
