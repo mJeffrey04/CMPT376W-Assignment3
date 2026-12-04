@@ -5,7 +5,7 @@
 
 ## Getting the program
 
-To get LogLens, find the green "<> Code" button at the top of our GitHub page and click on it, in the dropdown menu click "Download ZIP". Once it's downloaded, extract it to the desired location.
+To get LogLens, find the green "<> Code" button at the top of our GitHub page and click on it, in the dropdown menu click "Download ZIP". Once it's downloaded, extract it to the desired location. The main program exists as the python script `loglens.py`, the remaining included files are documentation related.
 
 ## Running a check
 
