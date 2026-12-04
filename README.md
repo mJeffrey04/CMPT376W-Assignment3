@@ -4,7 +4,9 @@ LogLens is a really simple program that tallies entries in your CSV logs. It is 
 
 ## Requirements
 
-Python 3.10 or later must be installed on the operating computer. Downloads can be found at https://www.python.org/downloads/
+Python 3.10 or later must be installed on the operating computer. Can check if any applicable versions are installed already by running `python --version`, `python3 --version`, or `py --version`, which all may point to different installations.
+Downloads can be found at https://www.python.org/downloads/
+
 
 ## Get started
 
